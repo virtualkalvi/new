@@ -1,0 +1,82 @@
+/* Full body background */
+body {
+    background-color: deepskyblue;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main box */
+.container {
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Input + Button styling */
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #555;
+    outline: none;
+}
+
+button {
+    background-color: blue;
+    color: whitesmoke;
+    height: 35px;
+    width: 70px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: navy;
+}
+
+/* List container */
+.container2 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* List items */
+ul {
+    width: 100%;
+    padding: 0;
+}
+
+ul li {
+    list-style: none;
+    background: #f3f3f3;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #444;
+    width: 100%;      /* FIXED width */
+    box-sizing: border-box;
+}
